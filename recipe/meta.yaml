@@ -3,7 +3,7 @@
 
 package:
   name: r-fme
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4b6d39dc8df646d862d661014ea7d71e29b768943c13a5483788a46c67baeae9
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
